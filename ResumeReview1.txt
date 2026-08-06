@@ -1,0 +1,127 @@
+Free Resume Review
+Aug 4, 2026
+
+Claudia Baker -
+Resume Expert
+Dear Anshuman,
+Thank you for choosing our resume review service. As a former senior recruiter, I have reviewed thousands of resumes, and I will provide you with honest and constructive feedback on yours. I will point out your resume’s strengths and weaknesses and suggest ways to improve on sentences like “Advanced frontend observability with Sentry proactive monitoring and Amplitude telemetry, cutting bug-resolution time and driving data-informed product iterations.” as well as on the organization, format, and layout. My goal is to help you create a resume that showcases your skills, achievements, and personality in the best possible way. I hope you find this review helpful and informative.
+
+
+Organization and visual appearance
+I’m glad to see that you’ve incorporated all relevant sections in your resume. Many applicants forget certain sections or mix things up. And great news! You did well. Your professional summary, work experience, and educational background are all in your resume.
+
+Later under “Resume writing,” I will provide you with more information on these sections and some tips on how to improve. So, please be patient :)
+
+Resume length
+It is excellent that you’ve put your resume on one page only. Many applicants tend to make their resume too long by having two or even more pages. A one-page resume helps to maintain the reader’s attention. It’s easy to get bogged down in lengthy resumes that contain too much information. A one-page resume demonstrates your ability to be concise and communicate effectively. This is an important skill in many industries, particularly in those that require clear, efficient communication.
+
+Usage of fonts
+Last but not least, I want to give you feedback regarding the usage of fonts in your resume. At the moment, you are using multiple fonts. I will shortly explain why this is not optimal.
+
+When it comes to creating a professional resume, consistency is key. Using the same font throughout your document not only creates a polished and cohesive appearance, but it also makes your resume easier to read and understand. Multiple fonts can be distracting and confusing for the reader, causing them to lose focus on the content of your resume. Additionally, using different fonts can make it appear as though you lack attention to detail and may not take the job opportunity seriously. By choosing one font and sticking to it, you can showcase your professionalism and dedication to presenting yourself in the best possible light to potential employers.
+
+I also recommend reducing the number of different font sizes. I found 7 in your resume: (10, 7, 1, 25, 9, 11, 14). As a rule of thumb, you should stick to a maximum of three different font sizes. Keep in mind that the goal of using different font sizes in a resume is to create a visually appealing and easy-to-read document that highlights your skills and experiences. Using a limited number of font sizes and styles can help you achieve this goal and ensures that your resume is professional and polished. Too many different sizes gives the opposite impression to the recruiter.
+
+Besides font sizes, there is also the topic of color management. I generally recommend using only two font colors for your resume, just as you did. So, there’s nothing to improve here.
+
+When choosing the colors, keep in mind what you want to achieve. The goal is to enhance its readability and visual appeal while also ensuring that it remains polished and professional.
+
+Contact information and address
+Including your location and contact details in a resume is of the utmost importance for several reasons. It provides potential employers with essential information to reach out to you for interviews and follow-up discussions. By providing the city where you’re currently located, including state and zip code, you give employers a clear understanding of your geographical proximity to the workplace and, if applicable, demonstrate your willingness to relocate.
+
+If you’re wondering if you should include your street address, the answer is rather no. Employers do not care too much about it, and it poses a risk to your privacy. Who knows who might get your resume one day.
+
+In short, be sure to include your place of residence on your resume, but leave out your street address. Even if you’re planning to use a letter of application with your location on it, your resume should have the address as well. This is the only way to ensure that the applicant tracking system knows your address.
+
+On the positive side, it’s worth mentioning that you put in both your email address and phone number. This is especially important because you want to make communication with the recruiter as easy as possible.
+
+
+Resume writing
+For the resume writing analysis, I have provided some general recommendations which I believe to be helpful, and also very specific feedback regarding each section of your resume.
+
+Professional summary
+The professional summary is a brief section at the beginning of a resume that provides an overview of a candidate’s professional experience and skills. This section should typically include information about your most notable achievements, skills, and qualifications, as well as a summary of your career goals. It’s important to include a professional summary in your resume because it’s the first thing potential employers will look for when reviewing your application. A well-written professional summary can grab their attention and give them a quick overview of your strengths and qualifications. It is one of the best opportunities to stand out from other applicants.
+
+Your resume contains a professional summary, which is good. The length of your professional summary is also on point. As a rule of thumb, you should use between 50 and 100 words.
+
+Work experience
+The work experience section is a crucial part of any resume and is a must for any resume. It provides a detailed overview of the candidate’s previous work experience, including job titles, company names, dates of employment, and a brief description of their job duties and accomplishments. It’s important to include this section in your resume because it demonstrates to potential employers that you have the necessary experience and skills to do the job you are applying for. It also highlights your professional growth and development over time, which can give employers insight into your potential to succeed in their organization.
+
+The first thing I always check is if the listed positions are in chronological order. This is the case with your resume. So, good job!
+
+Employers are often most interested in your current or most recent position, as it gives them insight into your current skill set and level of experience. By listing your work experience in descending chronological order, employers can quickly see your career progression and how you have developed and grown in your previous roles.
+
+One thing I recognized though is that you didn’t put a start and end date for some listed positions. Please make sure to add it for every position and include both the month and year.
+
+Education
+The education section of a resume is another critical component that provides insight into a candidate’s academic background. This section typically includes information about the candidate’s degree(s), major(s), institution(s) attended, and graduation date(s). Including this section in your resume is important because it shows potential employers that you have the academic background and knowledge necessary to perform the job duties of the role you’re applying for. It can also give employers an idea of your interests and areas of expertise.
+
+As for your work experience section, the first thing I checked was if the entries are in chronological order. You did a good job here by using the correct sequence.
+
+Listing degrees and certificates in reverse chronological order showcases the most recent and relevant educational experiences. Overall, chronological order helps provide a comprehensive overview of your academic background, making it easier for employers to evaluate your qualifications for the job.
+
+Skills
+A skills section is essential for every resume as it quickly highlights your relevant abilities, making your application stand out. It’s especially useful for showcasing proficiencies not obvious in your work history. This section is also crucial for passing through applicant tracking systems (ATSs), which filter resumes based on relevant keywords.
+
+But it’s also important to keep the skills section concise and not to list too many skills. As a rule of thumb, you should keep the number of skills in this section between 8 to 15 and adapt it for every job application. So, my recommendation to you is to rework this section a bit.
+
+Wording
+When it comes to the resume wording, I would like to stress one thing. Your resume is essentially an advertisement for yourself. Always keep in mind that the writing has to represent your experience and skills in the best possible way. It should be precise and convincing.
+
+One of the best ways to make an impression is to use action words. They allow you to win over the hiring manager with your experience and skills and significantly increase your chances of landing an interview.
+
+When looking at the wording in your resume, I found very weak phrases like:
+
+“Advanced frontend observability with Sentry proactive monitoring and Amplitude telemetry, cutting bug-resolution time and driving data-informed product iterations.”
+“Built and maintained an in-house reusable UI library with Shadcn UI and Tailwind CSS, improving frontend consistency and cross-team developer velocity.”
+I strongly suggest changing these phrases and using strong action words along with quantification. It is fairly easy to do, and I have provided two examples below to give you some guidance:
+
+Example of weak phrases:
+
+“Responsible for handling all sales activities”
+“I was the supervisor for seven Customer Service agents”
+
+To make these phrases more impactful, you could, for instance, say:
+
+“Spearheaded all sales activities and increased annual revenue by 60%”
+“Supervised a team of seven Customer Service agents and decreased handling time by 20%”
+
+Do you see the difference? The weak phrases make you seem like a doer. Rephrasing them lets you come across as an achiever. If possible, quantify your achievements to make your statements stronger.
+
+
+File requirements
+When submitting your resume to potential employers, it is important to use the correct file type and ensure that the file size is appropriate.
+
+Well done! You saved your resume in PDF format which is very common for sending resumes and a good choice. It ensures that the recruiter will see your resume exactly as you created it. The only issue with resumes in PDF format is that most companies use applicant tracking systems (ATS) that can have difficulties extracting information from PDF files. This especially applies to column-based resume layouts. So, make sure to optimize your resume for ATS.
+
+I am aware that there are different opinions on this topic, but if you trust my advice, always go for a PDF format for your resume. In case you’re curious, PDF is the de facto standard format for resumes. The only exemption is if the employer explicitly asks for a different file type.
+
+Your resume file size, compared to other applicants:
+51 Kb
+At 0.05 MB, your resume’s file size is just fine. For the future, make sure that your resume is always below 2 MB in size. It will ensure it isn’t blocked and can be fully read by the resume screening software.
+
+
+ATS test run
+Most companies use applicant tracking systems (ATS) to streamline the hiring process and manage a high volume of applications. These systems use software to read resumes and extract information to automatically identify the most suitable candidates. These are passed on to the hiring manager. Therefore, it is crucial to ensure the software is able to read your resume and interpret your experience and skills the way you want to be seen.
+
+I used one of the most popular and advanced applicant tracking systems to check how it sees your resume. You can find the extracted data below and check if this is how you want to be seen by the hiring manager.
+
+Conclusion
+Anshuman, you’ve reached the end of my review. I hope you found my analysis helpful. I have summarized all suggested changes below. I recommend implementing them right away to ensure your resume always passes the applicant tracking system and convinces the hiring manager.
+
+Please also remember to customize your resume for each position you apply for. Highlighting the relevant skills and achievements asked for in the job description is essential. It allows you to convince the hiring manager that you have exactly the right skill set for the job.
+
+Check out the results of the ATS test run above. It shows you how the ATS and the hiring manager will see you. The results should align with the requirements of every job you apply for.
+
+Step-by-step instructions
+Please feel free to email me with any quesions.
+
+We’re here to help you put your best foot forward.
+
+Thank you.
+
+
+
+Claudia Baker
+Resume Expert
+cbaker@jobleads.com
