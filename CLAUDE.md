@@ -309,8 +309,40 @@ xelatex resume-swe.tex
 1. **Bullet points**: Start with action verbs or strong adjectives
 2. **Metrics**: Include numbers when possible (e.g., "increased by 25%")
 3. **Bold keywords**: Emphasize key technologies, achievements, metrics
-4. **ATS optimization**: White text at bottom includes keywords for Applicant Tracking Systems
+4. **ATS optimization**: See "ATS Constraints" below. Do NOT re-add hidden white keyword text.
 5. **One page rule**: Main resume should fit on one page; use variants for more content
+
+## ATS Constraints (do not regress these)
+
+These rules came out of two external resume reviews (Aug 2026) and are load-bearing.
+`sections/ats-keywords.tex` still exists on disk but is **intentionally unreferenced**.
+
+1. **Submit `variants/resume-single-col.pdf` to any ATS.** The two-column `resume.tex`
+   is for human/portfolio sharing only. A parser reads two columns straight across, so
+   the two-column build interleaves the summary with the work history.
+2. **No icons, one font family.** FontAwesome is removed from `config/style.tex`.
+   Icon glyphs are unparseable, and loading the icon font also made the resume
+   register as using multiple typefaces. Contact details use `Email:` / `Phone:` labels.
+3. **Three font sizes only**: `\Large` (name), `\normalsize` (body), `\small` (metadata).
+   No `\Huge`, `\footnotesize`, or explicit `\fontsize`.
+4. **No hidden text.** The old white 1pt keyword block was detected by the review as a
+   stray 1pt font size; it also claimed content not present in the visible resume.
+   Keywords must be earned in the body text.
+5. **Never separate a label from its value with `\hfill`.** `pdftotext` treats a wide
+   horizontal gap as a line break, so `\hfill` between a job title and its dates emitted
+   the employer *after* the dates. `\cventry`, `\projectentry`, and `\smallcventry`
+   therefore join fields with a literal `\textbar{}` in a single text run.
+6. **Full month and year in dates**: `July 2022 -- Present`, not `July'22 - Present`.
+   Apostrophe-year forms parse unreliably.
+
+Verify any change with:
+
+```bash
+make clean && make && cd variants && xelatex resume-single-col.tex
+pdftotext variants/resume-single-col.pdf -   # reading order must match visual order
+pdffonts variants/resume-single-col.pdf      # one family, no FontAwesome
+pdfinfo  variants/resume-single-col.pdf      # Pages: 1
+```
 
 ## Known Issues & Quirks
 

@@ -1,4 +1,4 @@
-\documentclass[10pt]{extarticle}
+\documentclass[9pt]{extarticle}
 
 % Import styling and package configuration
 \input{../config/style.tex}
@@ -14,8 +14,12 @@
 \pagenumbering{gobble}
 
 \begingroup
-\hyphenpenalty 10000
-\exhyphenpenalty 10000
+% Discourage hyphenation but do NOT forbid it: at 10000 LaTeX cannot break a long
+% word and overflows the right margin instead, which visually clips text (e.g.
+% "technical documenta|tion"). A high-but-finite penalty keeps hyphens rare.
+\hyphenpenalty 700
+\exhyphenpenalty 700
+\emergencystretch 2em
 
 \makeheader
 
@@ -33,8 +37,6 @@
 \input{../sections/projects.tex}
 \vspace{2.5mm}
 \input{../sections/courses.tex}
-\input{../sections/ats-keywords.tex}
-
 \end{multicols}
 
 \endgroup

@@ -22,16 +22,11 @@
 % Table arrays and column customization
 \usepackage{array}
 
-% Font Awesome icons
+% Fonts: a single font family only.
+% FontAwesome was removed deliberately -- the icon glyphs were unreadable to ATS
+% parsers, and loading the icon font made the resume register as using multiple
+% font families. Contact details now use plain-text labels (see \makeheader).
 \usepackage{fontspec}
-\IfFileExists{fonts/FontAwesome.ttf}{
-  \defaultfontfeatures[FontAwesome]{Path=fonts/, Extension=.ttf}
-}{
-  \IfFileExists{../fonts/FontAwesome.ttf}{
-    \defaultfontfeatures[FontAwesome]{Path=../fonts/, Extension=.ttf}
-  }{}
-}
-\usepackage{fontawesome}
 
 % Hyperlinks
 \usepackage[hidelinks, unicode]{hyperref}

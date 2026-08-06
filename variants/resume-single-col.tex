@@ -1,7 +1,17 @@
-\documentclass[10pt]{extarticle}
+% ATS-optimized single-column resume.
+% Use THIS build for any application that goes through an applicant tracking
+% system. A single column guarantees the parser reads the document top-to-bottom
+% in the order a human would; the two-column resume.tex interleaves the two
+% columns when parsed and scrambles the summary into the work history.
+\documentclass[9pt]{extarticle}
 
 % Import styling and package configuration
 \input{../config/style.tex}
+
+% Variant-local margin override. style.tex uses 0.25in for the two-column build;
+% a single column at that margin produces an uncomfortably long measure, so widen
+% it here for readability without affecting resume.tex.
+\geometry{margin=0.28in}
 
 \title{Curriculum vitae}
 \author{Anshuman Singh}
@@ -14,27 +24,22 @@
 \pagenumbering{gobble}
 
 \begingroup
-\hyphenpenalty 10000
-\exhyphenpenalty 10000
+% Discourage hyphenation but do NOT forbid it: at 10000 LaTeX cannot break a long
+% word and overflows the right margin instead, which visually clips text (e.g.
+% "technical documenta|tion"). A high-but-finite penalty keeps hyphens rare.
+\hyphenpenalty 700
+\exhyphenpenalty 700
+\emergencystretch 2em
 
 \makeheader
 
 % Single column layout - all sections flow vertically
+\input{../sections/summary.tex}
 \input{../sections/experience.tex}
-\vspace{1mm}
-
-\input{../sections/projects.tex}
-\vspace{1mm}
-
 \input{../sections/skills.tex}
-\vspace{1mm}
-
+\input{../sections/projects.tex}
 \input{../sections/education.tex}
-\vspace{1mm}
-
 \input{../sections/certifications.tex}
-
-\input{../sections/ats-keywords.tex}
 
 \endgroup
 \end{document}
