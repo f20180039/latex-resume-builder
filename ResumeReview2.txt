@@ -1,0 +1,262 @@
+# Resume Analysis Report
+
+---
+
+# Overall Score
+
+**68%**
+
+## Keyword Analysis
+
+Your resume is missing important keywords related to your job title. Consider incorporating the keywords below to enhance your resume's effectiveness.
+
+### Missing Keywords to Include
+
+| Keyword                      | Example                                                                | Importance |
+| ---------------------------- | ---------------------------------------------------------------------- | ---------- |
+| **Technical leadership**     | *Provided technical leadership to guide project development.*          | **10/10**  |
+| **Software development**     | *Engaged in software development lifecycle from design to deployment.* | **10/10**  |
+| **Software architecture**    | *Created software architecture designs to meet business requirements.* | **10/10**  |
+| **Software testing**         | *Conducted software testing to validate application functionality.*    | **10/10**  |
+| **System design**            | *Executed system design for robust application architecture.*          | **10/10**  |
+| **Code review**              | *Performed code review to ensure adherence to coding standards.*       | **9/10**   |
+| **DevOps practices**         | *Implemented DevOps practices for streamlined development.*            | **7/10**   |
+| **Performance optimization** | *Conducted performance optimization to enhance application speed.*     | **7/10**   |
+| **Mobile development**       | *Engaged in mobile development for cross-platform applications.*       | **6/10**   |
+| **Algorithms**               | *Implemented algorithms to optimize application performance.*          | **6/10**   |
+
+---
+
+# Target Job Fit
+
+**Score: 96%**
+
+## Highlights
+
+* You demonstrate strong domain expertise in frontend engineering, particularly within the healthtech sector, by showcasing hands-on experience with scalable, high-performance applications and AI-driven features.
+* You provide clear, measurable achievements in your recent work at HealthPlix Technologies, such as optimizing revenue retention and reducing VisitPad re-renders by 25%, which directly align with the impact expected from a Senior Software Engineer.
+
+---
+
+# Experience and Achievements
+
+**Score: 92%**
+
+### Recommendation (1)
+
+Stronger resumes for senior engineering roles typically clarify reporting structures, such as specifying whether you led teams, managed direct reports, or reported to senior leadership.
+
+In your HealthPlix Technologies experience, it would be beneficial to indicate if you had any direct reports, mentored junior engineers, or collaborated with cross-functional leads. Adding this detail can further demonstrate your readiness for senior-level responsibilities and leadership expectations.
+
+---
+
+# Achievements and Impact
+
+**Score: 74%**
+
+## Highlights
+
+* You provide clear, specific, and factual details about your achievements and responsibilities, which helps establish credibility and demonstrates your impact in each role.
+* You consistently quantify your impact, such as increasing address precision from 90% to 99% and reducing VisitPad re-renders by 25%, which demonstrates a strong focus on measurable improvements.
+
+---
+
+# Project Descriptions
+
+**Score: 82%**
+
+### Recommendation (1)
+
+While your resume demonstrates strong technical achievements and project impact, it would benefit from more explicit references to your contributions in:
+
+* Technical documentation
+* Process standardization
+* Knowledge-sharing initiatives
+
+For example, in your current role at HealthPlix Technologies, you detail system architecture and optimization but do not mention creating API references, operational runbooks, or sharing best practices with your team.
+
+Stronger resumes typically include specific examples of documentation or training materials authored, or initiatives led to standardize processes. Adding these details can further highlight your leadership and collaborative skills.
+
+---
+
+# Quantifiable Results
+
+**Score: 20%**
+
+### Recommendations (5)
+
+While you describe several impactful achievements, such as optimizing revenue retention and reducing re-renders, stronger resumes typically include more quantifiable, result-oriented metrics for each responsibility.
+
+For example, in your HealthPlix Technologies role, you mention:
+
+* Resolving **95% of revenue leakage cases**
+* Reducing **VisitPad re-renders by 25%**
+
+These are excellent. However, other responsibilities—such as:
+
+* Building the reusable UI library
+* Advancing observability
+
+would benefit from specific metrics, for example:
+
+* Percentage improvement in developer velocity
+* Reduction in bug resolution time
+
+Consider adding quantifiable outcomes to all major achievements to provide a clearer picture of your impact.
+
+---
+
+# Formatting and ATS Readiness
+
+**Score: 50%**
+
+## Highlights
+
+* The resume maintains a clear, single-column structure throughout, supporting seamless top-to-bottom reading for ATS systems.
+* You have organized additional sections such as certifications and projects logically, ensuring they do not disrupt the overall flow of your resume.
+
+---
+
+# ATS Compatibility
+
+**Score: 52%**
+
+### Recommendations (3)
+
+Stronger resumes typically avoid the use of graphic elements or non-standard icons to ensure full ATS compatibility.
+
+In your contact section, icons such as:
+
+* Envelope ()
+* Mobile phone ()
+
+may not be recognized by all ATS systems.
+
+Consider replacing these with plain text labels such as:
+
+* **Email:**
+* **Phone:**
+
+to maximize parsing accuracy.
+
+---
+
+# Layout and Readability
+
+**Score: 48%**
+
+### Recommendations (9)
+
+Stronger resumes typically maintain consistent formatting for:
+
+* Section headers
+* Bullet points
+* Text alignment
+
+In your resume, the **Data Science Intern** experience is formatted differently from the **Frontend Engineer** experience, with the company name and location placed above the job title rather than in line with it.
+
+Consider standardizing the layout for all work experiences to ensure a uniform appearance and improve readability.
+
+---
+
+# Language and Communication
+
+**Score: 95%**
+
+## Highlights
+
+* You maintain a clear focus throughout your resume by including only relevant roles, experiences, and certifications that directly support your profile as a frontend engineer in the healthtech domain.
+* You consistently use strong, varied action verbs throughout your recent job descriptions and projects, which clearly convey both ownership and initiative in your work.
+
+---
+
+# Language Professionalism and Clarity
+
+**Score: 81%**
+
+### Recommendation (1)
+
+While your resume demonstrates strong technical achievements, some bullet points in the work experience section use phrases like:
+
+* "contributing to over 2 Crore in clinic sales"
+* "improving frontend consistency and cross-team developer velocity"
+
+without specifying your direct actions or measurable outcomes.
+
+Stronger resumes typically include more explicit details about your individual contributions, such as:
+
+* Quantifiable results
+* Specific technical implementations
+* Business outcomes directly attributable to your work
+
+This will help hiring managers better understand the value you bring to a team.
+
+---
+
+# Language Quality and Consistency
+
+**Score: 83%**
+
+### Recommendations (2)
+
+Stronger resumes typically maintain uniform punctuation style for bullet points and lists.
+
+In your resume, some bullet points end with periods while others do not (for example, under **Work Experience** and **Selected Projects**).
+
+Consider reviewing all bullet points to ensure consistent punctuation throughout—either ending all with periods or omitting them consistently.
+
+---
+
+# Personal and Professional Data
+
+**Score: 96%**
+
+## Highlights
+
+* You have provided complete educational details, including degree titles, institution names, and graduation years for each qualification, ensuring clarity and transparency.
+* You have maintained a clear and consistent employment timeline, with all roles showing appropriate start and end years, and no unexplained gaps or overlaps.
+
+---
+
+# Contact Information Accuracy
+
+**Score: 87%**
+
+### Recommendation (1)
+
+Stronger resumes typically display contact information in a dedicated section at the top, separate from headers or footers, and visually distinct from other content.
+
+In your resume, the contact details are embedded within the header area alongside your name and portfolio links, making them less visually distinct.
+
+Consider creating a clearly labeled **Contact Information** section at the top of your resume to ensure recruiters can quickly locate your details.
+
+---
+
+# Background and Expertise
+
+**Score: 95%**
+
+## Highlights
+
+* You demonstrate strong command of industry-specific terminology throughout your work experience, particularly in the healthtech domain, which showcases your alignment with sector expectations.
+* You have presented a well-structured and prominently positioned skills section that clearly highlights your core competencies, making it easy for reviewers to assess your technical fit at a glance.
+
+---
+
+# Soft Skills
+
+**Score: 82%**
+
+### Recommendation (1)
+
+Stronger resumes typically include explicit examples of simplifying complex or technical concepts for non-specialist audiences.
+
+While your experience with AI-driven modules and cross-team collaboration is clear, the resume does not explicitly mention translating technical details for stakeholders, clients, or less technical colleagues.
+
+Consider adding a bullet point or summary describing how you have:
+
+* Communicated complex technical concepts to non-technical stakeholders
+* Explained project outcomes to diverse audiences
+* Bridged technical and non-technical teams
+
+This can further showcase your communication skills and ability to collaborate across functions.
